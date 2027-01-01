@@ -8,7 +8,8 @@ others.
 ## What you get
 - **Layout:** `src/`, `tests/` (PHPUnit 12.5 bootstrap + `AbstractTestCase`), `var/` for build artefacts.
 - **Quality gates:** Mago formatter, linter, analyzer and guard with the ecosystem policy and **no
-  baseline**; Igor worker-safety audit (pinned auditor version); PHPUnit with coverage.
+  baseline**; Igor worker-safety audit (`scripts/igor-pinned.sh`: one pinned release, its archive checked);
+  PHPUnit with coverage.
 - **CI:** one canonical `.github/workflows/main.yml`, identical in every component (`wfl ci:check`
   compares them). It skips only inside this template repository.
 - **Supply chain:** Dependabot (Composer + GitHub Actions, minor/patch), CycloneDX SBOM, `composer audit`,
